@@ -1,0 +1,45 @@
+@model HoSoVM
+@{
+    ViewData["Title"] = "Hồ sơ cá nhân";
+    if (User.IsInRole("Admin")) { Layout = "/Areas/Admin/Views/Shared/_AdminLayout.cshtml"; }
+    var name = User.Identity?.Name?.Trim() ?? "";
+}
+<section class="profile-shell">
+    <header class="page-heading"><h1>Hồ sơ cá nhân</h1></header>
+    <div class="profile-layout">
+        <aside class="content-panel profile-summary">
+            @if (Model.AnhDaiDien is not null)
+            {
+                <img src="@Model.AnhDaiDien" class="profile-picture" alt="Ảnh đại diện" />
+            }
+            else
+            {
+                <span class="profile-placeholder" aria-hidden="true">@(name.Length == 0 ? "?" : System.Globalization.StringInfo.GetNextTextElement(name).ToUpperInvariant())</span>
+            }
+            <h2>@name</h2>
+            <p>@Model.Email</p>
+            <a href="/tai-khoan/doi-mat-khau" class="btn btn-outline-secondary btn-sm mt-3">Đổi mật khẩu</a>
+        </aside>
+        <form method="post" asp-action="HoSo" class="content-panel" enctype="multipart/form-data">
+            <h2 class="h5 mb-3">Thông tin cá nhân</h2>
+            <div asp-validation-summary="ModelOnly"></div>
+            <div class="mb-3">
+                <label asp-for="HoTen" class="form-label">Họ tên</label>
+                <input asp-for="HoTen" class="form-control" autocomplete="name" />
+                <span asp-validation-for="HoTen"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="SoDienThoai" class="form-label">Số điện thoại</label>
+                <input asp-for="SoDienThoai" class="form-control" autocomplete="tel" />
+                <span asp-validation-for="SoDienThoai"></span>
+            </div>
+            <div class="mb-3">
+                <label asp-for="FileAnh" class="form-label">Ảnh đại diện</label>
+                <input asp-for="FileAnh" class="form-control" type="file" accept="image/jpeg,image/png" aria-describedby="avatarHint" />
+                <span asp-validation-for="FileAnh"></span>
+                <p id="avatarHint" class="small text-secondary mt-1 mb-0">JPG/JPEG, PNG · Tối đa 3 MB.</p>
+            </div>
+            <div class="form-actions"><button class="btn btn-khmer">Lưu thay đổi</button></div>
+        </form>
+    </div>
+</section>

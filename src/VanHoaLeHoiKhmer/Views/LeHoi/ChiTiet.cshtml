@@ -1,0 +1,60 @@
+@model ChiTietVM
+@{
+    ViewData["Title"] = Model.LeHoi.TieuDe;
+    ViewData["Description"] = Model.LeHoi.MoTaNgan;
+    var festival = Model.LeHoi;
+}
+<nav aria-label="Đường dẫn" class="breadcrumb-line">
+    <a href="/">Trang chủ</a><span aria-hidden="true">/</span><a href="/le-hoi">Lễ hội</a><span aria-hidden="true">/</span><span aria-current="page">@festival.TieuDe</span>
+</nav>
+<section class="festival-lead" aria-labelledby="festival-title">
+    <header class="detail-heading">
+        <span class="category-label">@festival.LoaiLeHoi.TenLoai</span>
+        <h1 id="festival-title">@festival.TieuDe</h1>
+        <p>@festival.MoTaNgan</p>
+    </header>
+    <img src="@(festival.AnhDaiDien ?? VanHoaLeHoiKhmer.Data.FestivalImageCatalog.Placeholder)" alt="@festival.TieuDe" class="detail-img" fetchpriority="high" />
+</section>
+<div class="detail-content">
+    <article class="story-panel">
+        <h2>Câu chuyện lễ hội</h2>
+        <div class="prose">@festival.NoiDung</div>
+        @if (!string.IsNullOrWhiteSpace(festival.YNghia))
+        {
+            <h2>Ý nghĩa văn hóa</h2>
+            <div class="prose">@festival.YNghia</div>
+        }
+    </article>
+    <aside class="facts-panel">
+        <h2>Thông tin lễ hội</h2>
+        <dl class="festival-facts">
+            <dt>Thời gian tổ chức</dt>
+            <dd>@festival.ThoiGianToChuc</dd>
+            <dt>Địa điểm</dt>
+            <dd>@(festival.DiaDiem ?? "Đang cập nhật")</dd>
+        </dl>
+        @Html.AntiForgeryToken()
+        <button type="button" class="btn btn-outline-khmer w-100 @(Model.DaYeuThich ? "saved" : "")" data-favorite="@festival.MaLeHoi" data-full-label="true" aria-pressed="@(Model.DaYeuThich ? "true" : "false")">@(Model.DaYeuThich ? "♥ Đã yêu thích" : "♡ Lưu yêu thích")</button>
+    </aside>
+</div>
+<section class="home-festivals" aria-labelledby="gallery-title">
+    <div class="section-title-row"><h2 id="gallery-title" class="section-heading">Thư viện ảnh</h2></div>
+    <div class="row g-4">
+        @foreach (var image in festival.HinhAnhs.OrderBy(i => i.MaHinhAnh))
+        {
+            <figure class="col-sm-6 col-xl-4 gallery-item">
+                <a href="@image.DuongDan" target="_blank" rel="noopener">
+                    <img class="gallery-img" src="@image.DuongDan" alt="@(image.ChuThich ?? festival.TieuDe)" loading="lazy" />
+                </a>
+                @if (!string.IsNullOrWhiteSpace(image.ChuThich))
+                {
+                    <figcaption>@image.ChuThich</figcaption>
+                }
+            </figure>
+        }
+        @if (festival.HinhAnhs.Count == 0)
+        {
+            <p class="text-secondary">Thư viện ảnh đang được cập nhật.</p>
+        }
+    </div>
+</section>

@@ -1,0 +1,51 @@
+@model NguoiDungListVM
+@{ ViewData["Title"] = "Quản lý người dùng"; }
+<header class="admin-heading">
+    <div><h1>Quản lý người dùng</h1><p>Tra cứu tài khoản, vai trò và trạng thái hoạt động.</p></div>
+</header>
+<form method="get" class="filter-bar user-filter">
+    <div>
+        <label for="tuKhoa" class="form-label">Tên hoặc email</label>
+        <input id="tuKhoa" name="tuKhoa" value="@Model.TuKhoa" class="form-control" placeholder="Tìm theo tên hoặc email" />
+    </div>
+    <button class="btn btn-khmer">Tìm kiếm</button>
+</form>
+@if (!string.IsNullOrWhiteSpace(Model.TuKhoa))
+{
+    <div class="result-line"><a asp-action="Index">Xóa bộ lọc</a></div>
+}
+<div class="table-panel management-table">
+    <div class="table-responsive" tabindex="0" aria-label="Danh sách người dùng">
+        <table class="table">
+            <thead><tr><th scope="col">Người dùng</th><th scope="col">Vai trò</th><th scope="col">Ngày đăng ký</th><th scope="col">Trạng thái</th></tr></thead>
+            <tbody>
+                @foreach (var account in Model.DanhSach)
+                {
+                    <tr>
+                        <td><div class="table-identity"><div><strong>@account.HoTen</strong><small>@account.Email</small></div></div></td>
+                        <td>@(account.VaiTro.TenVaiTro == "Admin" ? "Quản trị viên" : "Người dùng")</td>
+                        <td class="text-nowrap">@account.NgayTao.AddHours(7).ToString("dd/MM/yyyy")</td>
+                        <td><span class="status-tag @(account.TrangThai ? "status-on" : "status-off")">@(account.TrangThai ? "Hoạt động" : "Ngừng hoạt động")</span></td>
+                    </tr>
+                }
+                @if (Model.DanhSach.Count == 0)
+                {
+                    <tr><td colspan="4" class="table-empty">Không tìm thấy người dùng.</td></tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+@if (Model.TongTrang > 1)
+{
+    <nav aria-label="Phân trang người dùng" class="mt-4">
+        <ul class="pagination flex-wrap">
+            @for (var p = Math.Max(1, Model.Trang - 2); p <= Math.Min(Model.TongTrang, Model.Trang + 2); p++)
+            {
+                <li class="page-item @(p == Model.Trang ? "active" : "")">
+                    <a asp-action="Index" asp-route-trang="@p" asp-route-tuKhoa="@Model.TuKhoa" class="page-link" aria-current="@(p == Model.Trang ? "page" : null)">@p</a>
+                </li>
+            }
+        </ul>
+    </nav>
+}

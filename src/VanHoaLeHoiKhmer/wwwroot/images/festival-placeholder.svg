@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Ảnh lễ hội đang được cập nhật">
+<rect width="800" height="450" fill="#fff7ed"/><rect x="280" y="115" width="240" height="150" rx="12" fill="none" stroke="#b08969" stroke-width="4"/>
+<circle cx="340" cy="165" r="18" fill="#ff9000"/><path d="m295 245 70-60 50 40 38-30 52 50" fill="none" stroke="#633e1c" stroke-width="4" stroke-linejoin="round"/>
+<text x="400" y="325" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" fill="#402e32">Ảnh đang cập nhật</text>
+</svg>

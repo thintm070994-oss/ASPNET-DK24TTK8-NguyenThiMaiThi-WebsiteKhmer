@@ -1,0 +1,59 @@
+@{
+    var current = ViewContext.RouteData.Values["controller"]?.ToString();
+    var festivals = current == "LeHoi" || current == "HinhAnh";
+    var name = User.Identity?.Name?.Trim() ?? "";
+    var initials = string.Concat(name.Split(' ', StringSplitOptions.RemoveEmptyEntries).Take(2)
+        .Select(word => System.Globalization.StringInfo.GetNextTextElement(word))).ToUpperInvariant();
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <partial name="_Head" />
+    <link rel="stylesheet" href="~/css/admin.css" asp-append-version="true" />
+</head>
+<body class="admin-body">
+    <a class="skip-link" href="#main-content">Đến nội dung chính</a>
+    <header class="admin-header">
+        <div class="admin-topbar">
+            <button type="button" class="btn btn-sm btn-outline-secondary d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#adminSidebar" aria-controls="adminSidebar" aria-label="Mở menu quản trị">☰</button>
+            <a href="/Admin" class="admin-brand">
+                <span class="brand-mark" aria-hidden="true"><span></span></span>
+                <span><strong>Lễ hội Khmer</strong><small>Quản trị nội dung</small></span>
+            </a>
+            <div class="admin-account">
+                <a href="/" class="admin-public-link d-none d-sm-inline">Xem website <span aria-hidden="true">↗</span></a>
+                <a href="/tai-khoan/ho-so" class="user-avatar" aria-label="Hồ sơ của @name">@(initials.Length == 0 ? "Q" : initials)</a>
+            </div>
+        </div>
+        <div class="offcanvas-lg offcanvas-start admin-sidebar" id="adminSidebar" tabindex="-1" aria-labelledby="adminMenuTitle">
+            <div class="admin-sidebar-inner">
+                <div class="admin-sidebar-header d-lg-none">
+                    <strong id="adminMenuTitle">Quản trị nội dung</strong>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#adminSidebar" aria-label="Đóng menu"></button>
+                </div>
+                <nav class="admin-nav" aria-label="Điều hướng quản trị">
+                    <a class="admin-link" href="/Admin" aria-current="@(current == "Dashboard" ? "page" : null)">Tổng quan</a>
+                    <a class="admin-link" href="/Admin/LeHoi" aria-current="@(festivals ? "location" : null)">Lễ hội</a>
+                    <a class="admin-link" href="/Admin/LoaiLeHoi" aria-current="@(current == "LoaiLeHoi" ? "location" : null)">Loại lễ hội</a>
+                    <a class="admin-link" href="/Admin/NguoiDung" aria-current="@(current == "NguoiDung" ? "page" : null)">Người dùng</a>
+                </nav>
+                <div class="admin-nav-tools">
+                    <a class="admin-link d-lg-none" href="/">Xem website <span aria-hidden="true">↗</span></a>
+                    <a class="admin-link" href="/tai-khoan/ho-so" aria-current="@(current == "TaiKhoan" ? "location" : null)">Hồ sơ</a>
+                    <form method="post" action="/tai-khoan/dang-xuat">
+                        @Html.AntiForgeryToken()
+                        <button class="admin-link" type="submit">Đăng xuất <span aria-hidden="true">↪</span></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main id="main-content" class="admin-content" tabindex="-1">
+        <partial name="_Notifications" />
+        @RenderBody()
+    </main>
+    <footer class="admin-footer">Lễ hội Khmer · Quản trị nội dung</footer>
+    <partial name="_Scripts" />
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

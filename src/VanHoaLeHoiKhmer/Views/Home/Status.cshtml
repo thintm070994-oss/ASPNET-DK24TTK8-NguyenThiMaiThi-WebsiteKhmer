@@ -1,0 +1,16 @@
+@model int
+@using Microsoft.AspNetCore.Diagnostics
+@{
+    ViewData["Title"] = Model == 404 ? "Không tìm thấy trang" : Model == 403 ? "Không có quyền truy cập" : "Có lỗi xảy ra";
+    var originalPath = Context.Features.Get<IStatusCodeReExecuteFeature>()?.OriginalPath
+        ?? Context.Features.Get<IExceptionHandlerPathFeature>()?.Path
+        ?? Context.Request.Path.Value;
+    var adminPage = User.IsInRole("Admin") && originalPath?.StartsWith("/Admin", StringComparison.OrdinalIgnoreCase) == true;
+    if (adminPage) { Layout = "/Areas/Admin/Views/Shared/_AdminLayout.cshtml"; }
+}
+<section class="empty-state my-4">
+    <span class="empty-symbol" aria-hidden="true">@Model</span>
+    <h1>@ViewData["Title"]</h1>
+    <p>@(Model == 403 ? "Tài khoản của bạn chưa được cấp quyền truy cập khu vực này." : "Vui lòng kiểm tra đường dẫn hoặc quay lại trang chính.")</p>
+    <a href="@(adminPage ? "/Admin" : "/")" class="btn btn-khmer">@(adminPage ? "Về trang quản trị" : "Về trang chủ") <span aria-hidden="true">→</span></a>
+</section>

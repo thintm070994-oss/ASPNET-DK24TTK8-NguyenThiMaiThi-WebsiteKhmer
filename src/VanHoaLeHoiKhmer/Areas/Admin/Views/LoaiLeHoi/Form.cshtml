@@ -1,0 +1,22 @@
+@model LoaiLeHoiVM
+@{ ViewData["Title"] = Model.MaLoai == 0 ? "Thêm loại lễ hội" : "Sửa loại lễ hội"; }
+<header class="admin-heading">
+    <div><h1>@ViewData["Title"]</h1><p>Loại tạm ẩn sẽ ẩn các lễ hội thuộc loại đó ở phía người xem.</p></div>
+    <a asp-action="Index" class="btn btn-outline-secondary"><span aria-hidden="true">←</span> Danh sách loại</a>
+</header>
+<form class="content-panel admin-form" method="post" asp-action="@(Model.MaLoai == 0 ? "Create" : "Edit")" asp-route-id="@(Model.MaLoai == 0 ? (int?)null : Model.MaLoai)">
+    <input type="hidden" asp-for="MaLoai" />
+    <div asp-validation-summary="ModelOnly"></div>
+    <div class="mb-3">
+        <label asp-for="TenLoai" class="form-label"></label>
+        <input asp-for="TenLoai" class="form-control" />
+        <span asp-validation-for="TenLoai"></span>
+    </div>
+    <div class="mb-3">
+        <label asp-for="MoTa" class="form-label"></label>
+        <textarea asp-for="MoTa" class="form-control" rows="4"></textarea>
+        <span asp-validation-for="MoTa"></span>
+    </div>
+    <label class="form-check form-switch"><input asp-for="TrangThai" class="form-check-input" /><span class="form-check-label">Hoạt động</span></label>
+    <div class="form-actions"><button class="btn btn-khmer">Lưu loại lễ hội</button><a asp-action="Index" class="btn btn-outline-secondary">Hủy</a></div>
+</form>

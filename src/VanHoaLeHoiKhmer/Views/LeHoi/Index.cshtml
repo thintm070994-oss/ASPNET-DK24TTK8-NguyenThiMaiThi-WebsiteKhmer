@@ -1,0 +1,31 @@
+@model LeHoiListVM
+@{ ViewData["Title"] = "Khám phá lễ hội"; }
+<header class="page-heading page-banner">
+    <div>
+        <span class="eyebrow">Văn hóa Khmer Nam Bộ</span>
+        <h1>Khám phá lễ hội</h1>
+        <p>Tìm hiểu phong tục, nghi lễ và câu chuyện của từng mùa hội.</p>
+    </div>
+</header>
+<form method="get" class="filter-bar">
+    <div>
+        <label for="tuKhoa" class="form-label">Từ khóa</label>
+        <input id="tuKhoa" name="tuKhoa" value="@Model.TuKhoa" class="form-control" placeholder="Nhập tên hoặc nội dung lễ hội" />
+    </div>
+    <div>
+        <label for="maLoai" class="form-label">Loại lễ hội</label>
+        <select id="maLoai" name="maLoai" class="form-select" asp-for="MaLoai" asp-items="@(new SelectList(Model.DanhSachLoai, "MaLoai", "TenLoai"))">
+            <option value="">Tất cả loại lễ hội</option>
+        </select>
+    </div>
+    <button class="btn btn-khmer">Tìm kiếm <span aria-hidden="true">→</span></button>
+</form>
+<div class="result-line">
+    <p>Tìm thấy <strong>@Model.TongSo</strong> lễ hội</p>
+    @if (!string.IsNullOrWhiteSpace(Model.TuKhoa) || Model.MaLoai.HasValue)
+    {
+        <a href="/le-hoi">Xóa bộ lọc</a>
+    }
+</div>
+<partial name="_FestivalGrid" model="Model" />
+<partial name="_FestivalPagination" model="Model" />

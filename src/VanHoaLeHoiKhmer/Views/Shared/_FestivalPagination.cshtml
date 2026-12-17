@@ -1,0 +1,10 @@
+@model LeHoiListVM
+@if (Model.TongTrang > 1)
+{
+    <nav aria-label="Phân trang lễ hội" class="mt-4"><ul class="pagination justify-content-center flex-wrap">
+    @for (var p = Math.Max(1, Model.Trang - 2); p <= Math.Min(Model.TongTrang, Model.Trang + 2); p++)
+    {
+        <li class="page-item @(p == Model.Trang ? "active" : "")"><a class="page-link" asp-area="@(ViewContext.RouteData.Values["area"]?.ToString() ?? "")" asp-controller="LeHoi" asp-action="Index" asp-route-tuKhoa="@Model.TuKhoa" asp-route-maLoai="@Model.MaLoai" asp-route-trang="@p" aria-current="@(p == Model.Trang ? "page" : null)">@p</a></li>
+    }
+    </ul></nav>
+}

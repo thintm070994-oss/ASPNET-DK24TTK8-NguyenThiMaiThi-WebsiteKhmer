@@ -1,0 +1,702 @@
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\appsettings.Development.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\appsettings.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Data\OriginalImageSources.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.staticwebassets.runtime.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.staticwebassets.endpoints.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.exe
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.deps.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.runtimeconfig.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.pdb
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Azure.Core.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Azure.Identity.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Humanizer.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.ClientModel.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.CodeDom.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Memory.Data.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Security.Cryptography.Pkcs.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win\lib\net10.0\System.Security.Cryptography.Pkcs.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.csproj.AssemblyReference.cache
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.GeneratedMSBuildEditorConfig.editorconfig
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.AssemblyInfoInputs.cache
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.AssemblyInfo.cs
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.csproj.CoreCompileInputs.cache
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.MvcApplicationPartsAssemblyInfo.cache
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.RazorAssemblyInfo.cache
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.RazorAssemblyInfo.cs
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\scopedcss\bundle\VanHoaLeHoiKhmer.styles.css
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\wowauiarfc-{0}-ytg4dbv456-ytg4dbv456.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\1c1t3vytov-{0}-utaej51bzf-utaej51bzf.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\pqyhbo91dl-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\rq7j1huntm-{0}-b8gp5b34ig-b8gp5b34ig.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\2f5afq9v2d-{0}-93cvlid1av-93cvlid1av.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\lujngyl3n6-{0}-7go5qtwwkr-7go5qtwwkr.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\ji51ksvttt-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\oiwrofwwvq-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\3facwx4rmp-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\c8xudjhit5-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0dsq7q9k1j-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\18335tgqsj-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\wugcwrt3do-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\q5hllxb7n5-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\tysrz2j2w2-{0}-ub07r2b239-ub07r2b239.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\x4vccg9469-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\antq75hnni-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0h36k0p9c8-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\bsz981ku72-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\7ieq3v8gck-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\1g0rnsmamq-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\stamlxdl0w-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\cwuqjbkwef-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\dlwlrf04k6-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\wpsoo9672n-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\ctk6pcaxff-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\2gyh7h6koz-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\xdsmdbw2kw-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\fwcbknrntz-{0}-06098lyss8-06098lyss8.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\mhxpzx0zol-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\bd28yggvu5-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\sa5jnzmhu3-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\bvlu9jl0lz-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\yh4zvduccx-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\1blm9p9jk9-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\jfe0u6dcy5-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\s346ewfyk5-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\u254bm6ipq-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\9kmhbuuuto-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\63kduqh69x-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\qj2sotzijs-{0}-493y06b0oq-493y06b0oq.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\aa3fsph6qi-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0lzra6if8m-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\6c7aouz205-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\5isbp7ik8y-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\5xh4p14xbv-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\zko8m5eia2-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\t9xn4ztv41-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\yqsd1b7s4w-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\z5ruhfkyzw-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\kxrhp1ovmv-{0}-47otxtyo56-47otxtyo56.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0vqijiuplm-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\qzlu4efm12-{0}-356vix0kms-356vix0kms.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\hiasy6j23u-{0}-83jwlth58m-83jwlth58m.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\svor1zyw55-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\5ukww6bsnc-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\gryhz5yt3g-{0}-ag7o75518u-ag7o75518u.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\9pmwh4e6ap-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\ugzv12tn4w-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\dn9tyrbmoh-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\7wwytjtf1q-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\badxksre7c-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\yxcwnsh7s0-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\pv1uvbib6j-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\3y182hacd5-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.build.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.development.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\swae.build.ex.cache
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLe.AA57D2D6.Up2Date
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\refint\VanHoaLeHoiKhmer.dll
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.pdb
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.genruntimeconfig.cache
+D:\SUPPORT_FULL\ASP.NET_Vanhoalehoi_Khmer - New\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\ref\VanHoaLeHoiKhmer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\appsettings.Development.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Data\OriginalImageSources.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\appsettings.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.staticwebassets.runtime.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.staticwebassets.endpoints.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.exe
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.deps.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.runtimeconfig.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.runtimeconfig.dev.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.pdb
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Azure.Core.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Azure.Identity.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Humanizer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.ClientModel.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.CodeDom.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Memory.Data.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.csproj.AssemblyReference.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.AssemblyInfoInputs.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.AssemblyInfo.cs
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.csproj.CoreCompileInputs.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.MvcApplicationPartsAssemblyInfo.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.RazorAssemblyInfo.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.RazorAssemblyInfo.cs
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.sourcelink.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\scopedcss\scopedcss.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\scopedcss\bundle\VanHoaLeHoiKhmer.styles.css
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\j8m25d2q1e-{0}-rjdcloqhyr-rjdcloqhyr.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\xwo9uic916-{0}-dadicjtrx4-dadicjtrx4.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\wowauiarfc-{0}-ytg4dbv456-ytg4dbv456.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\1c1t3vytov-{0}-utaej51bzf-utaej51bzf.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\pqyhbo91dl-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\rq7j1huntm-{0}-b8gp5b34ig-b8gp5b34ig.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\2f5afq9v2d-{0}-93cvlid1av-93cvlid1av.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\lujngyl3n6-{0}-7go5qtwwkr-7go5qtwwkr.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\ji51ksvttt-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\oiwrofwwvq-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\3facwx4rmp-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\c8xudjhit5-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0dsq7q9k1j-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\18335tgqsj-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\wugcwrt3do-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\q5hllxb7n5-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\tysrz2j2w2-{0}-ub07r2b239-ub07r2b239.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\x4vccg9469-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\antq75hnni-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0h36k0p9c8-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\bsz981ku72-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\7ieq3v8gck-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\1g0rnsmamq-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\stamlxdl0w-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\cwuqjbkwef-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\dlwlrf04k6-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\wpsoo9672n-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\ctk6pcaxff-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\2gyh7h6koz-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\xdsmdbw2kw-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\fwcbknrntz-{0}-06098lyss8-06098lyss8.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\mhxpzx0zol-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\bd28yggvu5-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\sa5jnzmhu3-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\bvlu9jl0lz-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\yh4zvduccx-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\1blm9p9jk9-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\jfe0u6dcy5-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\s346ewfyk5-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\u254bm6ipq-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\9kmhbuuuto-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\63kduqh69x-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\qj2sotzijs-{0}-493y06b0oq-493y06b0oq.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\aa3fsph6qi-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0lzra6if8m-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\6c7aouz205-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\5isbp7ik8y-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\5xh4p14xbv-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\zko8m5eia2-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\t9xn4ztv41-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\yqsd1b7s4w-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\z5ruhfkyzw-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\kxrhp1ovmv-{0}-47otxtyo56-47otxtyo56.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0vqijiuplm-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\qzlu4efm12-{0}-356vix0kms-356vix0kms.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\hiasy6j23u-{0}-83jwlth58m-83jwlth58m.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\svor1zyw55-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\5ukww6bsnc-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\gryhz5yt3g-{0}-ag7o75518u-ag7o75518u.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\9pmwh4e6ap-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\ugzv12tn4w-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\dn9tyrbmoh-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\7wwytjtf1q-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\badxksre7c-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\yxcwnsh7s0-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\pv1uvbib6j-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\3y182hacd5-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\ij0fdghgzw-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\mddhencysf-{0}-s4lgjzma9z-s4lgjzma9z.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.build.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.development.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\swae.build.ex.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLe.AA57D2D6.Up2Date
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\refint\VanHoaLeHoiKhmer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.pdb
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.genruntimeconfig.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\LeHoiKhmer\VanHoaLeHoiKhmer\obj\Debug\net10.0\ref\VanHoaLeHoiKhmer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\appsettings.Development.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\appsettings.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Data\OriginalImageSources.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.staticwebassets.endpoints.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.staticwebassets.runtime.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.exe
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.deps.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.runtimeconfig.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.runtimeconfig.dev.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\VanHoaLeHoiKhmer.pdb
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Azure.Core.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Azure.Identity.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Humanizer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Mono.TextTemplating.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\Newtonsoft.Json.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.ClientModel.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.CodeDom.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.Convention.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.Hosting.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.Runtime.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Composition.TypedParts.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Memory.Data.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.csproj.AssemblyReference.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.Config.js
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\HotReload\browser-tools-key.public.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\HotReload\browser-tools-key.private.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\rpswa.dswa.cache.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.GeneratedMSBuildEditorConfig.editorconfig
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.AssemblyInfoInputs.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.AssemblyInfo.cs
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.csproj.CoreCompileInputs.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.MvcApplicationPartsAssemblyInfo.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.RazorAssemblyInfo.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.RazorAssemblyInfo.cs
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.sourcelink.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\rjimswa.dswa.cache.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\jsmodules\jsmodules.build.manifest.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\scopedcss\scopedcss.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\scopedcss\bundle\VanHoaLeHoiKhmer.styles.css
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\j8m25d2q1e-{0}-rjdcloqhyr-rjdcloqhyr.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\xwo9uic916-{0}-dadicjtrx4-dadicjtrx4.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\wowauiarfc-{0}-ytg4dbv456-ytg4dbv456.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\1c1t3vytov-{0}-utaej51bzf-utaej51bzf.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\pqyhbo91dl-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\rq7j1huntm-{0}-b8gp5b34ig-b8gp5b34ig.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\2f5afq9v2d-{0}-93cvlid1av-93cvlid1av.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\lujngyl3n6-{0}-7go5qtwwkr-7go5qtwwkr.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\ji51ksvttt-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\oiwrofwwvq-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\3facwx4rmp-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\c8xudjhit5-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0dsq7q9k1j-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\18335tgqsj-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\wugcwrt3do-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\q5hllxb7n5-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\tysrz2j2w2-{0}-ub07r2b239-ub07r2b239.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\x4vccg9469-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\antq75hnni-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0h36k0p9c8-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\bsz981ku72-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\7ieq3v8gck-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\1g0rnsmamq-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\stamlxdl0w-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\cwuqjbkwef-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\dlwlrf04k6-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\wpsoo9672n-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\ctk6pcaxff-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\2gyh7h6koz-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\xdsmdbw2kw-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\fwcbknrntz-{0}-06098lyss8-06098lyss8.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\mhxpzx0zol-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\bd28yggvu5-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\sa5jnzmhu3-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\bvlu9jl0lz-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\yh4zvduccx-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\1blm9p9jk9-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\jfe0u6dcy5-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\s346ewfyk5-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\u254bm6ipq-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\9kmhbuuuto-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\63kduqh69x-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\qj2sotzijs-{0}-493y06b0oq-493y06b0oq.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\aa3fsph6qi-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0lzra6if8m-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\6c7aouz205-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\5isbp7ik8y-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\5xh4p14xbv-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\zko8m5eia2-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\t9xn4ztv41-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\yqsd1b7s4w-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\z5ruhfkyzw-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\kxrhp1ovmv-{0}-47otxtyo56-47otxtyo56.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\0vqijiuplm-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\qzlu4efm12-{0}-356vix0kms-356vix0kms.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\hiasy6j23u-{0}-83jwlth58m-83jwlth58m.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\svor1zyw55-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\5ukww6bsnc-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\gryhz5yt3g-{0}-ag7o75518u-ag7o75518u.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\9pmwh4e6ap-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\ugzv12tn4w-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\dn9tyrbmoh-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\7wwytjtf1q-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\badxksre7c-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\yxcwnsh7s0-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\pv1uvbib6j-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\3y182hacd5-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\ij0fdghgzw-{0}-j1ysqm8v3j-j1ysqm8v3j.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\compressed\mddhencysf-{0}-s4lgjzma9z-s4lgjzma9z.gz
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.build.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.build.json.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.development.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\swae.build.ex.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLe.AA57D2D6.Up2Date
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\refint\VanHoaLeHoiKhmer.dll
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.pdb
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\VanHoaLeHoiKhmer.genruntimeconfig.cache
+D:\ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer\src\VanHoaLeHoiKhmer\obj\Debug\net10.0\ref\VanHoaLeHoiKhmer.dll

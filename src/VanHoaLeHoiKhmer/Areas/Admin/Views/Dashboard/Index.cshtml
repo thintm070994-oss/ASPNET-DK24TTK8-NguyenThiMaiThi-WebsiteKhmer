@@ -1,0 +1,68 @@
+@model DashboardVM
+@{
+    ViewData["Title"] = "Tổng quan";
+    var maximum = Math.Max(1, Model.LeHoiTheoLoai.Select(x => x.SoLuong).DefaultIfEmpty().Max());
+}
+<header class="admin-heading dashboard-heading">
+    <div>
+        <h1>Tổng quan</h1>
+        <p>Thống kê nội dung và hoạt động trên website.</p>
+    </div>
+    <a href="/Admin/LeHoi/Create" class="btn btn-gold"><span aria-hidden="true">+</span> Thêm lễ hội</a>
+</header>
+<section class="stats-grid" aria-label="Thống kê website">
+    <article class="stat-card">
+        <div class="stat-label"><h2>Lễ hội</h2><span aria-hidden="true">◇</span></div>
+        <strong>@Model.TongLeHoi</strong>
+        <small>@Model.LeHoiHienThi bật hiển thị</small>
+    </article>
+    <article class="stat-card">
+        <div class="stat-label"><h2>Loại lễ hội</h2><span aria-hidden="true">▤</span></div>
+        <strong>@Model.TongLoai</strong>
+        <a href="/Admin/LoaiLeHoi">Xem danh sách <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="stat-card">
+        <div class="stat-label"><h2>Người dùng</h2><span aria-hidden="true">♙</span></div>
+        <strong>@Model.TongNguoiDung</strong>
+        <small>@Model.NguoiDungMoi30Ngay đăng ký trong 30 ngày qua</small>
+    </article>
+    <article class="stat-card">
+        <div class="stat-label"><h2>Lượt yêu thích</h2><span aria-hidden="true">♡</span></div>
+        <strong>@Model.TongYeuThich</strong>
+        <small>Tổng số lượt lưu lễ hội</small>
+    </article>
+</section>
+<div class="dashboard-panels">
+    <section class="table-panel dashboard-table">
+        <h2>Top 5 lễ hội được yêu thích</h2>
+        <div class="table-responsive">
+            <table class="table">
+                <thead><tr><th scope="col">Lễ hội</th><th scope="col" class="text-end">Lượt lưu</th></tr></thead>
+                <tbody>
+                    @foreach (var item in Model.TopYeuThich)
+                    {
+                        <tr><td>@item.Ten</td><td class="text-end"><span class="status-tag status-count">@item.SoLuong</span></td></tr>
+                    }
+                    @if (Model.TopYeuThich.Count == 0)
+                    {
+                        <tr><td colspan="2" class="table-empty">Chưa có lễ hội.</td></tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </section>
+    <section class="content-panel category-chart">
+        <h2>Lễ hội theo loại</h2>
+        @foreach (var item in Model.LeHoiTheoLoai)
+        {
+            <div class="chart-item">
+                <div><span>@item.Ten</span><strong>@item.SoLuong</strong></div>
+                <meter aria-label="@item.Ten" min="0" max="@maximum" value="@item.SoLuong">@item.SoLuong</meter>
+            </div>
+        }
+        @if (Model.LeHoiTheoLoai.Count == 0)
+        {
+            <p class="text-secondary mb-0">Chưa có loại lễ hội.</p>
+        }
+    </section>
+</div>

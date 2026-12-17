@@ -1,0 +1,49 @@
+@model LeHoi
+@{ ViewData["Title"] = "Thư viện ảnh"; }
+<header class="admin-heading">
+    <div><h1>Thư viện ảnh</h1><p>@Model.TieuDe</p></div>
+    <a href="/Admin/LeHoi" class="btn btn-outline-secondary"><span aria-hidden="true">←</span> Danh sách lễ hội</a>
+</header>
+<section class="content-panel upload-panel" aria-labelledby="upload-title">
+    <h2 id="upload-title">Thêm ảnh</h2>
+    <form method="post" asp-action="Upload" asp-route-id="@Model.MaLeHoi" enctype="multipart/form-data">
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label for="fileAnhs" class="form-label">Chọn ảnh</label>
+                <input id="fileAnhs" type="file" name="fileAnhs" multiple required accept="image/jpeg,image/png" class="form-control" aria-describedby="uploadHint" />
+                <small id="uploadHint" class="field-hint">Tối đa 10 ảnh JPG/JPEG hoặc PNG mỗi lần, 3 MB mỗi ảnh.</small>
+            </div>
+            <div class="col-md-6">
+                <label for="chuThich" class="form-label">Chú thích chung</label>
+                <input id="chuThich" name="chuThich" maxlength="250" class="form-control" />
+            </div>
+        </div>
+        <button class="btn btn-khmer mt-3">Tải ảnh lên</button>
+    </form>
+</section>
+<section aria-labelledby="images-title">
+    <div class="section-title-row"><h2 id="images-title" class="admin-section-title">Ảnh đã tải lên <span>(@Model.HinhAnhs.Count)</span></h2></div>
+    @if (Model.HinhAnhs.Count == 0)
+    {
+        <div class="empty-state"><p class="mb-0">Chưa có ảnh trong thư viện.</p></div>
+    }
+    else
+    {
+        <div class="admin-gallery">
+            @foreach (var image in Model.HinhAnhs.OrderBy(x => x.MaHinhAnh))
+            {
+                <article>
+                    <a href="@image.DuongDan" target="_blank" rel="noopener">
+                        <img src="@image.DuongDan" class="gallery-img" alt="@(image.ChuThich ?? Model.TieuDe)" loading="lazy" />
+                    </a>
+                    <div class="admin-gallery-body">
+                        <p>@(image.ChuThich ?? "Chưa có chú thích")</p>
+                        <form method="post" asp-action="Delete" asp-route-id="@image.MaHinhAnh" data-confirm="Xóa ảnh này khỏi thư viện?">
+                            <button class="btn btn-sm btn-outline-danger">Xóa ảnh</button>
+                        </form>
+                    </div>
+                </article>
+            }
+        </div>
+    }
+</section>

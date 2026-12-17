@@ -1,0 +1,15 @@
+@model LeHoi
+<article class="festival-card">
+    <a href="/le-hoi/@Model.Slug" class="festival-card-media" tabindex="-1" aria-hidden="true">
+        <img src="@(Model.AnhDaiDien ?? VanHoaLeHoiKhmer.Data.FestivalImageCatalog.Placeholder)" alt="" loading="lazy" />
+    </a>
+    <div class="festival-card-body">
+        <span class="category-label">@Model.LoaiLeHoi.TenLoai</span>
+        <h3><a href="/le-hoi/@Model.Slug">@Model.TieuDe</a></h3>
+        <p>@Model.MoTaNgan</p>
+        <div class="festival-card-footer">
+            <span class="festival-time"><span aria-hidden="true">◷</span> @Model.ThoiGianToChuc</span>
+            <a class="detail-link" href="/le-hoi/@Model.Slug" aria-label="Xem chi tiết @Model.TieuDe"><span aria-hidden="true">↗</span></a>
+        </div>
+    </div>
+</article>

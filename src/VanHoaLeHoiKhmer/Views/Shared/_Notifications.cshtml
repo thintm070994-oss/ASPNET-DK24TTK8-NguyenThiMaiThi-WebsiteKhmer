@@ -1,0 +1,4 @@
+<div id="notifications" class="notification-stack" aria-live="polite" aria-atomic="true">
+    @if (TempData["Success"] is string success) { <div class="app-notice notice-success" role="status">@success<button type="button" aria-label="Đóng thông báo">×</button></div> }
+    @if (TempData["Error"] is string error) { <div class="app-notice notice-error" role="alert">@error<button type="button" aria-label="Đóng thông báo">×</button></div> }
+</div>

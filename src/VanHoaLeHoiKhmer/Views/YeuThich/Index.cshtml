@@ -1,0 +1,13 @@
+@model LeHoiListVM
+@{ ViewData["Title"] = "Lễ hội yêu thích"; }
+<header class="page-heading page-banner">
+    <div>
+        <h1>Lễ hội yêu thích</h1>
+        <p>Những lễ hội bạn đã lưu để xem lại.</p>
+    </div>
+</header>
+@if (Model.DanhSach.Count > 0)
+{
+    <div class="result-line"><p><strong data-favorites-count>@Model.DanhSach.Count</strong> lễ hội đã lưu</p><a href="/le-hoi">Khám phá thêm <span aria-hidden="true">→</span></a></div>
+}
+<div data-favorites-page><partial name="_FestivalGrid" model="Model" /></div>

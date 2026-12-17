@@ -1,0 +1,62 @@
+@model LeHoiListVM
+@{ ViewData["Title"] = "Quản lý lễ hội"; }
+<header class="admin-heading">
+    <div><h1>Quản lý lễ hội</h1><p>Chỉnh sửa nội dung, hình ảnh và trạng thái hiển thị.</p></div>
+    <a asp-action="Create" class="btn btn-khmer"><span aria-hidden="true">+</span> Thêm lễ hội</a>
+</header>
+<form method="get" class="filter-bar">
+    <div>
+        <label for="tuKhoa" class="form-label">Tìm lễ hội</label>
+        <input id="tuKhoa" name="tuKhoa" value="@Model.TuKhoa" class="form-control" placeholder="Nhập tên hoặc mô tả lễ hội" />
+    </div>
+    <div>
+        <label for="MaLoai" class="form-label">Loại lễ hội</label>
+        <select asp-for="MaLoai" name="maLoai" class="form-select" asp-items="@(new SelectList(Model.DanhSachLoai, "MaLoai", "TenLoai"))">
+            <option value="">Tất cả loại</option>
+        </select>
+    </div>
+    <button class="btn btn-khmer">Tìm kiếm</button>
+</form>
+<div class="result-line">
+    <p><strong>@Model.TongSo</strong> lễ hội</p>
+    @if (!string.IsNullOrWhiteSpace(Model.TuKhoa) || Model.MaLoai.HasValue)
+    {
+        <a asp-action="Index">Xóa bộ lọc</a>
+    }
+</div>
+@Html.AntiForgeryToken()
+<div class="table-panel management-table">
+    <div class="table-responsive" tabindex="0" aria-label="Danh sách lễ hội">
+        <table class="table">
+            <thead>
+                <tr><th scope="col">Lễ hội</th><th scope="col">Loại</th><th scope="col">Hiển thị</th><th scope="col">Nổi bật</th><th scope="col">Thao tác</th></tr>
+            </thead>
+            <tbody>
+                @foreach (var festival in Model.DanhSach)
+                {
+                    <tr>
+                        <td><div class="table-identity">
+                            <img src="@(festival.AnhDaiDien ?? VanHoaLeHoiKhmer.Data.FestivalImageCatalog.Placeholder)" class="table-thumb" alt="" loading="lazy" />
+                            <div><strong>@festival.TieuDe</strong><small>@festival.ThoiGianToChuc</small></div>
+                        </div></td>
+                        <td>@festival.LoaiLeHoi.TenLoai</td>
+                        <td><button type="button" class="status-tag @(festival.TrangThai ? "status-on" : "status-off")" data-toggle-url="/Admin/LeHoi/DoiTrangThai" data-id="@festival.MaLeHoi" data-on="Hiển thị" data-off="Đang ẩn" aria-label="Đổi hiển thị @festival.TieuDe" aria-pressed="@(festival.TrangThai ? "true" : "false")">@(festival.TrangThai ? "Hiển thị" : "Đang ẩn")</button></td>
+                        <td><button type="button" class="status-tag @(festival.NoiBat ? "status-on" : "status-off")" data-toggle-url="/Admin/LeHoi/DoiNoiBat" data-id="@festival.MaLeHoi" data-on="Có" data-off="Không" aria-label="Đổi nổi bật @festival.TieuDe" aria-pressed="@(festival.NoiBat ? "true" : "false")">@(festival.NoiBat ? "Có" : "Không")</button></td>
+                        <td><div class="table-actions">
+                            <a asp-action="Edit" asp-route-id="@festival.MaLeHoi" class="btn btn-sm btn-outline-secondary">Sửa</a>
+                            <a href="/Admin/HinhAnh/@festival.MaLeHoi" class="btn btn-sm btn-outline-secondary">Ảnh</a>
+                            <form method="post" asp-action="Delete" asp-route-id="@festival.MaLeHoi" data-confirm="Xóa lễ hội cùng ảnh và lượt yêu thích? Thao tác này không thể hoàn tác.">
+                                <button class="btn btn-sm btn-outline-danger">Xóa</button>
+                            </form>
+                        </div></td>
+                    </tr>
+                }
+                @if (Model.DanhSach.Count == 0)
+                {
+                    <tr><td colspan="5" class="table-empty">Không có lễ hội phù hợp.</td></tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+<partial name="_FestivalPagination" model="Model" />

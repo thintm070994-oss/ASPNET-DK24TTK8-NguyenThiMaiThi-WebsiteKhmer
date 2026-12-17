@@ -1,0 +1,84 @@
+@{
+    var controller = ViewContext.RouteData.Values["controller"]?.ToString();
+    var action = ViewContext.RouteData.Values["action"]?.ToString();
+    var home = controller == "Home" && action == "Index";
+    var festivals = controller == "LeHoi";
+    var about = controller == "Home" && action == "GioiThieu";
+    var favorites = controller == "YeuThich";
+    const string accountImage = "/images/illustrations/sen-dolta-2.webp";
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head><partial name="_Head" /></head>
+<body class="public-body">
+    <a class="skip-link" href="#main-content">Đến nội dung chính</a>
+    <header class="site-header">
+        <nav class="site-container navbar navbar-expand-lg" aria-label="Điều hướng chính">
+            <a href="/" class="site-brand">
+                <span class="brand-mark" aria-hidden="true"><span></span></span>
+                <span><strong>Lễ hội Khmer</strong><small>Văn hóa Nam Bộ</small></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Mở menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav site-nav">
+                    <li><a href="/" class="nav-link" aria-current="@(home ? "page" : null)">Trang chủ</a></li>
+                    <li><a href="/le-hoi" class="nav-link" aria-current="@(festivals ? action == "Index" ? "page" : "location" : null)">Lễ hội</a></li>
+                    <li><a href="/Home/GioiThieu" class="nav-link" aria-current="@(about ? "page" : null)">Giới thiệu</a></li>
+                </ul>
+                <div class="site-account">
+                    @if (User.Identity?.IsAuthenticated == true)
+                    {
+                        <a href="/yeu-thich" class="nav-link" aria-current="@(favorites ? "page" : null)"><span aria-hidden="true">♡</span> Yêu thích</a>
+                        <a href="/tai-khoan/ho-so" class="btn btn-outline-khmer btn-sm">Hồ sơ</a>
+                        @if (User.IsInRole("Admin"))
+                        {
+                            <a href="/Admin" class="btn btn-khmer btn-sm">Quản trị</a>
+                        }
+                        <form method="post" action="/tai-khoan/dang-xuat">
+                            @Html.AntiForgeryToken()
+                            <button class="btn btn-link btn-sm">Đăng xuất</button>
+                        </form>
+                    }
+                    else
+                    {
+                        <a href="/tai-khoan/dang-nhap" class="nav-link">Đăng nhập</a>
+                        <a href="/tai-khoan/dang-ky" class="btn btn-khmer btn-sm">Đăng ký <span aria-hidden="true">↗</span></a>
+                    }
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main id="main-content" class="site-container public-main" tabindex="-1">
+        <partial name="_Notifications" />
+        @if (ViewData["AccountPage"] is true)
+        {
+            <div class="account-stage">
+                <div class="account-stage-form">@RenderBody()</div>
+                <div class="account-stage-media">
+                    <img src="@accountImage" alt="Tranh minh họa lễ Sen Dolta" />
+                </div>
+            </div>
+        }
+        else
+        {
+            @RenderBody()
+        }
+    </main>
+    <footer class="site-footer">
+        <div class="site-container footer-inner">
+            <a href="/" class="site-brand">
+                <span class="brand-mark" aria-hidden="true"><span></span></span>
+                <span><strong>Lễ hội Khmer</strong><small>Văn hóa Nam Bộ</small></span>
+            </a>
+            <nav aria-label="Liên kết cuối trang">
+                <a href="/le-hoi">Khám phá lễ hội</a>
+                <a href="/Home/GioiThieu">Về website <span aria-hidden="true">↗</span></a>
+            </nav>
+        </div>
+    </footer>
+    <partial name="_Scripts" />
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

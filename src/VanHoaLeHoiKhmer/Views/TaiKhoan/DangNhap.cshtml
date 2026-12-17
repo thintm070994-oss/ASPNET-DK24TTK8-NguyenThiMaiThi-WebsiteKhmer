@@ -1,0 +1,26 @@
+@model DangNhapVM
+@{
+    ViewData["Title"] = "Đăng nhập";
+    ViewData["AccountPage"] = true;
+}
+<section class="auth-card">
+    <h1>Đăng nhập</h1>
+    <p>Đăng nhập để xem lại những lễ hội bạn đã lưu.</p>
+    <form method="post" asp-action="DangNhap">
+        <div asp-validation-summary="ModelOnly"></div>
+        <input type="hidden" asp-for="ReturnUrl" />
+        <div class="mb-3">
+            <label asp-for="Email" class="form-label">Email</label>
+            <input asp-for="Email" class="form-control" autocomplete="email" />
+            <span asp-validation-for="Email"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="MatKhau" class="form-label">Mật khẩu</label>
+            <input asp-for="MatKhau" class="form-control" autocomplete="current-password" />
+            <span asp-validation-for="MatKhau"></span>
+        </div>
+        <div class="text-end small mb-3"><a href="/tai-khoan/quen-mat-khau">Quên mật khẩu?</a></div>
+        <button class="btn btn-khmer w-100">Đăng nhập <span aria-hidden="true">→</span></button>
+    </form>
+    <p class="small mt-4 mb-0">Chưa có tài khoản? <a href="/tai-khoan/dang-ky">Đăng ký ngay</a></p>
+</section>

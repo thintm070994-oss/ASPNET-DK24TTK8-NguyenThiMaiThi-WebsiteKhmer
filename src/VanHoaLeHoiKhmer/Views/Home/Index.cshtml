@@ -1,0 +1,64 @@
+@model HomeVM
+@{ ViewData["Title"] = "Trang chủ"; }
+
+<section class="home-hero" aria-labelledby="home-title">
+    <img class="hero-art" src="/images/illustrations/chua-khmer.webp" alt="Tranh minh họa chùa Khmer bên ao sen ở Trà Vinh" width="1672" height="941" fetchpriority="high" />
+    <div class="hero-copy">
+        <span class="eyebrow">Văn hóa Khmer Nam Bộ</span>
+        <h1 id="home-title">Mùa lễ hội<br /> Khmer</h1>
+        <p>Khám phá những ngày hội, nghi thức và câu chuyện của cộng đồng Khmer.</p>
+        <form class="hero-search" action="/le-hoi" method="get" role="search">
+            <label for="home-keyword" class="visually-hidden">Tìm lễ hội</label>
+            <input id="home-keyword" class="form-control" type="search" name="tuKhoa" placeholder="Tên lễ hội" />
+            <button class="btn btn-khmer" type="submit">Tìm kiếm <span aria-hidden="true">→</span></button>
+        </form>
+        <a href="/le-hoi" class="detail-link">Xem tất cả lễ hội <span aria-hidden="true">↗</span></a>
+    </div>
+</section>
+
+@if (Model.CacLoai.Count > 0)
+{
+    <nav class="home-categories" aria-labelledby="category-title">
+        <h2 id="category-title">Chủ đề</h2>
+        <ul class="category-list">
+            @foreach (var category in Model.CacLoai)
+            {
+                <li><a href="/le-hoi?maLoai=@category.MaLoai">@category.TenLoai <span aria-hidden="true">↗</span></a></li>
+            }
+        </ul>
+    </nav>
+}
+
+<section class="home-festivals" aria-labelledby="featured-title">
+    <div class="section-title-row">
+        <h2 id="featured-title" class="section-heading">Lễ hội nổi bật</h2>
+        <a href="/le-hoi" class="btn btn-outline-khmer btn-sm">Khám phá thêm <span aria-hidden="true">→</span></a>
+    </div>
+    @if (Model.NoiBat.Count == 0)
+    {
+        <p class="text-secondary">Lễ hội nổi bật đang được cập nhật.</p>
+    }
+    else
+    {
+        <div class="featured-grid @(Model.NoiBat.Count == 3 ? "featured-grid-spread" : "")">
+            @foreach (var festival in Model.NoiBat)
+            {
+                <partial name="_FestivalCard" model="festival" />
+            }
+        </div>
+    }
+</section>
+
+<section class="home-festivals" aria-labelledby="latest-title">
+    <div class="section-title-row"><h2 id="latest-title" class="section-heading">Lễ hội mới nhất</h2></div>
+    <div class="row g-4">
+        @foreach (var festival in Model.MoiNhat)
+        {
+            <div class="col-sm-6 col-lg-4"><partial name="_FestivalCard" model="festival" /></div>
+        }
+        @if (Model.MoiNhat.Count == 0)
+        {
+            <p class="text-secondary">Chưa có lễ hội để hiển thị.</p>
+        }
+    </div>
+</section>

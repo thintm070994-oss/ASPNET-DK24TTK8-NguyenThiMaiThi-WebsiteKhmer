@@ -1,0 +1,77 @@
+@model LeHoiFormVM
+@{ ViewData["Title"] = Model.MaLeHoi == 0 ? "Thêm lễ hội" : "Sửa lễ hội"; }
+<header class="admin-heading">
+    <div><h1>@ViewData["Title"]</h1><p>Cập nhật thông tin giới thiệu lễ hội Khmer.</p></div>
+    <a asp-action="Index" class="btn btn-outline-secondary"><span aria-hidden="true">←</span> Danh sách lễ hội</a>
+</header>
+<form method="post" asp-action="@(Model.MaLeHoi == 0 ? "Create" : "Edit")" asp-route-id="@(Model.MaLeHoi == 0 ? (int?)null : Model.MaLeHoi)" enctype="multipart/form-data">
+    <input type="hidden" asp-for="MaLeHoi" />
+    <div asp-validation-summary="ModelOnly"></div>
+    <div class="editor-grid">
+        <section class="content-panel editor-main">
+            <h2>Nội dung lễ hội</h2>
+            <div>
+                <label asp-for="TieuDe" class="form-label">Tên lễ hội</label>
+                <input asp-for="TieuDe" class="form-control" />
+                <span asp-validation-for="TieuDe"></span>
+            </div>
+            <div>
+                <label asp-for="MoTaNgan" class="form-label">Mô tả ngắn</label>
+                <textarea asp-for="MoTaNgan" class="form-control" rows="3"></textarea>
+                <span asp-validation-for="MoTaNgan"></span>
+            </div>
+            <div>
+                <label asp-for="NoiDung" class="form-label">Nội dung</label>
+                <textarea asp-for="NoiDung" class="form-control" rows="10" aria-describedby="contentHint"></textarea>
+                <small id="contentHint" class="field-hint">Xuống dòng để chia đoạn.</small>
+                <span asp-validation-for="NoiDung"></span>
+            </div>
+            <div>
+                <label asp-for="YNghia" class="form-label">Ý nghĩa</label>
+                <textarea asp-for="YNghia" class="form-control" rows="4"></textarea>
+                <span asp-validation-for="YNghia"></span>
+            </div>
+        </section>
+        <div class="editor-side">
+            <section class="content-panel editor-main">
+                <h2>Thông tin tổ chức</h2>
+                <div>
+                    <label asp-for="MaLoai" class="form-label"></label>
+                    <select asp-for="MaLoai" class="form-select" asp-items="@(new SelectList(Model.CacLoai, "MaLoai", "TenLoai"))">
+                        <option value="">Chọn loại lễ hội</option>
+                    </select>
+                    <span asp-validation-for="MaLoai"></span>
+                </div>
+                <div>
+                    <label asp-for="ThoiGianToChuc" class="form-label">Thời gian tổ chức</label>
+                    <input asp-for="ThoiGianToChuc" class="form-control" />
+                    <span asp-validation-for="ThoiGianToChuc"></span>
+                </div>
+                <div>
+                    <label asp-for="DiaDiem" class="form-label">Địa điểm</label>
+                    <input asp-for="DiaDiem" class="form-control" />
+                    <span asp-validation-for="DiaDiem"></span>
+                </div>
+            </section>
+            <section class="content-panel editor-main">
+                <h2>Ảnh và hiển thị</h2>
+                <div>
+                    <label asp-for="FileAnh" class="form-label">Ảnh đại diện</label>
+                    @if (Model.AnhDaiDien is not null)
+                    {
+                        <img src="@Model.AnhDaiDien" class="upload-preview" alt="Ảnh hiện tại" />
+                    }
+                    <input asp-for="FileAnh" type="file" accept="image/jpeg,image/png" class="form-control" aria-describedby="coverHint" />
+                    <small id="coverHint" class="field-hint">JPG/JPEG, PNG · Tối đa 3 MB.@(Model.AnhDaiDien is not null ? " Bỏ trống để giữ ảnh hiện tại." : "")</small>
+                    <span asp-validation-for="FileAnh"></span>
+                </div>
+                <label class="form-check form-switch"><input asp-for="TrangThai" class="form-check-input" /><span class="form-check-label">Hiển thị</span></label>
+                <label class="form-check form-switch"><input asp-for="NoiBat" class="form-check-input" /><span class="form-check-label">Lễ hội nổi bật</span></label>
+            </section>
+        </div>
+    </div>
+    <div class="form-actions">
+        <button class="btn btn-khmer">Lưu lễ hội</button>
+        <a asp-action="Index" class="btn btn-outline-secondary">Hủy</a>
+    </div>
+</form>

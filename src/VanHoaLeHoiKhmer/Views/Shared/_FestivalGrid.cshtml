@@ -1,0 +1,29 @@
+@model LeHoiListVM
+@{
+    var favoritesPage = ViewContext.RouteData.Values["controller"]?.ToString() == "YeuThich";
+}
+@Html.AntiForgeryToken()
+@if (Model.DanhSach.Count == 0)
+{
+    <div class="empty-state">
+        <span class="empty-symbol" aria-hidden="true">@(favoritesPage ? "♡" : "◇")</span>
+        <h2>@(favoritesPage ? "Chưa có lễ hội yêu thích" : "Không tìm thấy lễ hội phù hợp")</h2>
+        <p>@(favoritesPage ? "Chọn biểu tượng trái tim trên lễ hội bạn muốn lưu." : "Thử một từ khóa khác hoặc xóa bộ lọc.")</p>
+        <a href="/le-hoi" class="btn btn-khmer">Xem tất cả lễ hội <span aria-hidden="true">→</span></a>
+    </div>
+}
+else
+{
+    <div class="row g-4">
+        @foreach (var item in Model.DanhSach)
+        {
+            var saved = Model.YeuThichIds.Contains(item.MaLeHoi);
+            <div class="col-sm-6 col-lg-4 saved-card">
+                <div class="position-relative h-100">
+                    <partial name="_FestivalCard" model="item" />
+                    <button type="button" class="favorite-button @(saved ? "saved" : "")" data-favorite="@item.MaLeHoi" aria-label="Yêu thích @item.TieuDe" aria-pressed="@(saved ? "true" : "false")">@(saved ? "♥" : "♡")</button>
+                </div>
+            </div>
+        }
+    </div>
+}
