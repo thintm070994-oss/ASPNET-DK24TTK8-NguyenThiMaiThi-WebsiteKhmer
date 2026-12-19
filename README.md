@@ -1,4 +1,4 @@
-# ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer
+﻿# ASPNET-DK24TTK8-NguyenThiMaiThi-WebsiteKhmer
 # VanHoaLeHoiKhmer
 
 VanHoaLeHoiKhmer là website giới thiệu các lễ hội của cộng đồng Khmer Nam Bộ. Người xem có thể tìm theo tiêu đề hoặc mô tả ngắn, lọc theo loại lễ hội và xem thông tin về thời gian tổ chức, địa điểm, ý nghĩa văn hóa và thư viện ảnh.
@@ -84,7 +84,7 @@ Khi tạo cơ sở dữ liệu mới ở chế độ phát triển với cấu h
 | Thông tin đăng nhập | Giá trị |
 | --- | --- |
 | Email | `adminkhmer@gmail.com` |
-| Mật khẩu | `Khmer@2026` |
+| Mật khẩu | `admin1234` |
 
 Sau khi đăng nhập, quản trị viên được chuyển đến `/Admin`. Với cơ sở dữ liệu đã có sẵn, dùng thông tin đăng nhập hiện tại của tài khoản quản trị.
 
