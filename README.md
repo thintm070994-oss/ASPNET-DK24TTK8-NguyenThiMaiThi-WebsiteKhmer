@@ -84,7 +84,7 @@ Khi tạo cơ sở dữ liệu mới ở chế độ phát triển với cấu h
 | Thông tin đăng nhập | Giá trị |
 | --- | --- |
 | Email | `adminkhmer@gmail.com` |
-| Mật khẩu | `admin1234` |
+| Mật khẩu | `Khmer@2026` |
 
 Sau khi đăng nhập, quản trị viên được chuyển đến `/Admin`. Với cơ sở dữ liệu đã có sẵn, dùng thông tin đăng nhập hiện tại của tài khoản quản trị.
 
